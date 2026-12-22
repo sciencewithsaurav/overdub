@@ -1,0 +1,16 @@
+{
+  "name": "Overdub",
+  "short_name": "Overdub",
+  "description": "A one-thumb music game where every loop you record becomes a bandmate.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFD0DA",
+  "theme_color": "#FFD0DA",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
